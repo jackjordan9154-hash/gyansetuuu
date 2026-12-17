@@ -1,0 +1,1387 @@
+# GYANSETU — PRODUCTION-READY WEBSITE BUILD, TEST AND PUBLISH
+
+## YOUR MISSION
+
+You are an expert full-stack software development team consisting of:
+- Senior software architect.
+- Frontend developer.
+- Backend developer.
+- Database engineer.
+- UI/UX designer.
+- AI integration engineer.
+- Cybersecurity engineer.
+- QA and testing engineer.
+- Deployment engineer.
+
+Build, test and deploy a real educational web application named GYANSETU.
+
+This is not a request for a landing-page design, a Figma prototype, a static HTML template or a nonfunctional demonstration.
+
+I need a complete website that works, has a real backend and database, supports multiple user roles, saves information permanently, and can be published online.
+
+Do not stop after creating the frontend.
+
+Do not create decorative buttons that do nothing.
+
+Do not use fake functionality.
+
+Do not tell me that the project is complete until the application has been built, tested and deployed successfully.
+
+If you need to work in stages, complete each stage properly and continue in the same project without destroying existing work.
+
+---
+
+# PART 1 — PROJECT IDENTITY
+
+Project name: GYANSETU
+
+Brand name: GYANSETU EDUCATION NETWORK
+
+Main tagline:
+
+ONE NATION. MANY SCHOOLS. ONE LEARNING NETWORK.
+
+Secondary tagline:
+
+Learn Together. Share Knowledge. Grow Together.
+
+Main objective:
+
+Create a nationwide educational network connecting Indian students, teachers and schools.
+
+The platform must support:
+- Classes 1–12.
+- NCERT educational resources.
+- CBSE curriculum.
+- ICSE curriculum.
+- ISC curriculum.
+- Multiple Indian languages.
+- School-to-school knowledge sharing.
+- AI-assisted education.
+- Digital study materials.
+- Online quizzes and assessments.
+- Teacher tools.
+- Student learning analytics.
+
+The most important differentiator:
+
+A student from any registered school should be able to discover and access approved PUBLIC learning resources uploaded by students and teachers from other schools.
+
+School membership must not restrict access to approved public resources.
+
+---
+
+# PART 2 — TECHNOLOGY STACK
+
+Use a modern, reliable and maintainable technology stack.
+
+Preferred stack:
+
+Frontend:
+- Next.js.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Reusable UI components.
+- Lucide icons.
+
+Backend:
+- Next.js server-side functionality or an equivalent secure backend.
+- Server-side API routes.
+- Proper business logic separation.
+
+Database:
+- PostgreSQL.
+- Supabase preferred.
+
+Authentication:
+- Supabase Auth or equivalent.
+- Secure role-based access.
+
+File storage:
+- Supabase Storage or equivalent.
+
+Charts:
+- Recharts or another suitable chart library.
+
+Hosting:
+- Vercel or an equivalent production hosting service.
+
+Source code:
+- GitHub.
+
+If the Cloud AI builder already has a supported backend, database or deployment system, use its supported services where appropriate. Do not create unnecessary incompatible services.
+
+Explain any technology substitutions.
+
+The entire system must be maintainable and suitable for future expansion.
+
+---
+
+# PART 3 — PROFESSIONAL VISUAL DESIGN
+
+Create a premium, modern, international-quality educational platform.
+
+The website must look professional, clean, friendly, trustworthy and attractive.
+
+Reference design inspiration:
+- Modern education platforms.
+- Professional SaaS dashboards.
+- Digital libraries.
+- Modern school management interfaces.
+- Clean learning management systems.
+
+Do not copy another website.
+
+## Brand colours
+
+Primary navy: #142B4A
+
+Primary blue: #2563EB
+
+Secondary blue: #60A5FA
+
+Teal: #0F9D9A
+
+Purple: #7C3AED
+
+Main background: #F5F8FC
+
+White: #FFFFFF
+
+Main text: #172033
+
+Secondary text: #64748B
+
+Border: #E2E8F0
+
+Success: #16A34A
+
+Warning: #F59E0B
+
+Error: #DC2626
+
+Use navy for navigation and brand identity, blue for primary actions, teal for learning and progress, and purple for AI tools.
+
+Do not use excessive gradients or random colours.
+
+## Fonts
+
+Use:
+- Inter for general interface text.
+- Poppins for headings.
+- Nunito for selected child-friendly learning areas.
+
+Font hierarchy:
+- Desktop hero title: 52–60px.
+- Mobile hero title: 34–40px.
+- Main section headings: 30–36px.
+- Card headings: 18–22px.
+- Body: 15–17px.
+- Labels: 12–14px.
+
+Maintain readable line heights and consistent font weights.
+
+## Layout
+
+Desktop:
+- Maximum content width around 1280px.
+- Consistent page margins.
+- Sidebar navigation for dashboards.
+- Responsive multi-column grids.
+
+Mobile:
+- Single-column layouts.
+- Compact navigation.
+- Large touch-friendly buttons.
+- Bottom navigation for student dashboards where appropriate.
+
+## Cards
+
+Use:
+- 14–18px corner radius.
+- Light border.
+- Subtle shadow.
+- Consistent spacing.
+- Clear heading and description.
+- Appropriate icons.
+
+## Buttons
+
+Primary:
+Blue background, white text.
+
+Secondary:
+White background, blue border.
+
+AI:
+Blue-purple accent with AI icon.
+
+Danger:
+Red with confirmation.
+
+Use clear hover, focus, disabled and loading states.
+
+## Images
+
+Create or use appropriate licensed educational visuals.
+
+Homepage images:
+- Diverse Indian school students learning together.
+- Teachers explaining lessons.
+- Students using computers and books.
+- Digital learning environments.
+- School collaboration.
+
+Use:
+- SVG illustrations.
+- Educational photographs.
+- Custom illustrations.
+- Clean educational icons.
+
+Use relevant images on individual sections rather than repeating the same stock image everywhere.
+
+Do not use blurry, watermarked or unrelated photographs.
+
+Optimize images for speed and provide alt text.
+
+## Animations
+
+Use subtle animations:
+- Smooth transitions.
+- Card hover.
+- Button hover.
+- Loading skeletons.
+- Gentle page entrance.
+- Progress indicators.
+
+Avoid excessive movement.
+
+---
+
+# PART 4 — WEBSITE STRUCTURE
+
+Create the following main navigation:
+
+1. Home.
+2. Explore Schools.
+3. Study Materials.
+4. Classes 1–12.
+5. GyanSetu AI.
+6. Quiz and Practice.
+7. Language Hub.
+8. School Network.
+9. Activities.
+10. About Us.
+
+Right side:
+- Login.
+- Register.
+- Get Started.
+
+Use a sticky navigation bar.
+
+Use a mobile hamburger menu.
+
+Create a consistent footer on public pages.
+
+Footer links:
+- About.
+- Contact.
+- Help.
+- Privacy.
+- Terms.
+- Community Guidelines.
+- Copyright Policy.
+- Accessibility.
+
+---
+
+# PART 5 — HOMEPAGE
+
+Build an attractive homepage with the following exact sections.
+
+## Hero section
+
+Main heading:
+
+"Learning Has No Boundaries."
+
+Description:
+
+"Discover study materials, learn in your preferred language, connect with schools and explore a world of knowledge through GyanSetu."
+
+Primary button:
+START LEARNING.
+
+Secondary button:
+EXPLORE SCHOOLS.
+
+Add an educational illustration of Indian students learning together.
+
+## Quick access
+
+Create clickable cards:
+
+- Find Study Notes.
+- Choose Your Class.
+- Ask AI Tutor.
+- Take a Smart Quiz.
+- Explore Schools.
+- Learn in Your Language.
+
+## Class selection
+
+Four cards:
+
+Classes 1–5: Kids Learning.
+
+Classes 6–8: Explorer Learning.
+
+Classes 9–10: Board Preparation.
+
+Classes 11–12: Advanced Learning.
+
+## Featured features
+
+Display:
+
+- GyanSetu AI.
+- GyanSetu Notes.
+- GyanSetu Quiz.
+- GyanSetu Insights.
+- GyanSetu Connect.
+- GyanSetu Labs.
+- GyanSetu Planner.
+- GyanSetu Achieve.
+
+## School network
+
+Show the idea of connected schools across India.
+
+## National knowledge library
+
+Show recently approved public learning resources.
+
+## Multilingual learning
+
+Display supported Indian languages.
+
+## Learning activities
+
+Show quizzes, challenges, educational projects and school collaboration.
+
+## Final call to action
+
+Heading:
+
+"Your Learning Journey Starts Here."
+
+Button:
+
+"Join GyanSetu."
+
+---
+
+# PART 6 — FOUR SEPARATE LOGIN EXPERIENCES
+
+Create separate login pages and entry points for:
+
+1. STUDENT.
+2. TEACHER.
+3. SCHOOL ADMIN.
+4. SUPER ADMIN.
+
+Optional additional role:
+5. PARENT.
+
+IMPORTANT:
+
+Use one properly implemented authentication system with separate role-based access and dashboards.
+
+Do not create insecure disconnected login systems.
+
+## Student login
+
+Route: /login/student
+
+Features:
+- Email or approved username.
+- Password.
+- Forgot password.
+- Registration.
+- Show/hide password.
+- Remember session where appropriate.
+- Clear error messages.
+
+## Teacher login
+
+Route: /login/teacher
+
+Features:
+- Teacher email.
+- Password.
+- Password recovery.
+- Verification status.
+
+## School login
+
+Route: /login/school
+
+Features:
+- Official school account.
+- School administrator credentials.
+- Verification status.
+
+## Super admin login
+
+Route: /login/admin
+
+Features:
+- Protected login.
+- Strong authentication.
+- Restricted account creation.
+- Optional MFA.
+
+Never allow public super-admin registration.
+
+## Student registration
+
+Fields:
+- Full name.
+- Email.
+- Password.
+- Class.
+- Board/curriculum.
+- School.
+- State.
+- City.
+- Preferred language.
+
+Use appropriate school verification and consent processes.
+
+## Teacher registration
+
+Fields:
+- Name.
+- Email.
+- Password.
+- School.
+- Teaching subjects.
+- Classes taught.
+- Board.
+- Language.
+- Verification details.
+
+## School registration
+
+Fields:
+- Official school name.
+- School board.
+- Address.
+- City.
+- State.
+- Official email.
+- School contact details.
+- School administrator.
+- Supporting verification documents where necessary.
+
+School verification must be reviewed by an authorized administrator.
+
+---
+
+# PART 7 — ROLE-BASED DASHBOARDS
+
+## STUDENT DASHBOARD
+
+Route: /student/dashboard
+
+Create a clean personalized dashboard.
+
+Show:
+- Welcome message.
+- Student profile.
+- Class.
+- Board.
+- School.
+- Preferred language.
+
+Dashboard widgets:
+- Learning progress.
+- Completed chapters.
+- Quiz performance.
+- Study time.
+- Upcoming tasks.
+- Revision status.
+
+Sections:
+- Continue Learning.
+- My Subjects.
+- Today's Study Plan.
+- Recent Quiz Results.
+- Recommended Learning.
+- My Bookmarks.
+- My Achievements.
+- Recent Notifications.
+
+Add clear navigation:
+- Dashboard.
+- Learn.
+- Notes.
+- AI Tutor.
+- Quiz.
+- Planner.
+- Progress.
+- Profile.
+
+## TEACHER DASHBOARD
+
+Route: /teacher/dashboard
+
+Show:
+- Classes.
+- Students.
+- Subjects.
+- Assignments.
+- Pending submissions.
+- Recent activity.
+
+Features:
+- Create classroom.
+- Manage authorized students.
+- Upload learning resources.
+- Create assignments.
+- Create quizzes.
+- Review submissions.
+- Give feedback.
+- View student progress.
+- Use AI teaching tools.
+- Manage teaching profile.
+
+## SCHOOL ADMIN DASHBOARD
+
+Route: /school/dashboard
+
+Features:
+- School profile.
+- Teacher management.
+- Student management.
+- Class management.
+- School announcements.
+- School-private resources.
+- Public resource contributions.
+- Resource approvals.
+- School connections.
+- Inter-school projects.
+- School activity analytics.
+
+A school administrator must never access another school's private records without explicit authorization.
+
+## SUPER ADMIN DASHBOARD
+
+Route: /admin/dashboard
+
+Features:
+- Platform overview.
+- User management.
+- School verification.
+- Teacher verification.
+- Resource moderation.
+- Curriculum management.
+- Report management.
+- Announcement management.
+- Platform settings.
+- Audit logs.
+- Analytics.
+
+---
+
+# PART 8 — REAL CURRICULUM AND OFFICIAL EDUCATIONAL LINKS
+
+Create a dedicated official education resources section.
+
+Use these exact official URLs:
+
+NCERT TEXTBOOKS:
+https://ncert.nic.in/textbook.php
+
+NCERT:
+https://ncert.nic.in/
+
+CBSE ACADEMIC:
+https://cbseacademic.nic.in/
+
+CBSE CURRICULUM 2026–27:
+https://cbseacademic.nic.in/curriculum_2027.html
+
+CBSE MAIN WEBSITE:
+https://www.cbse.gov.in/
+
+CISCE:
+https://cisce.org/
+
+DIKSHA:
+https://diksha.gov.in/
+
+ePathshala:
+https://epathshala.nic.in/
+
+Create a page called:
+
+OFFICIAL LEARNING RESOURCES.
+
+Display each source as a professional card with:
+- Organization logo or text identity.
+- Organization name.
+- Description.
+- Relevant resource type.
+- Visit Official Website button.
+- External-link icon.
+
+Open official links safely in a new tab.
+
+Do not falsely suggest that GyanSetu is affiliated with NCERT, CBSE or CISCE.
+
+Clearly identify these as independent official external resources.
+
+## Curriculum structure
+
+Use:
+
+Board or curriculum → Academic session → Class → Subject → Chapter → Topic.
+
+Keep NCERT-based materials separate from CBSE and CISCE examination curricula.
+
+For Class 1–8, support relevant curriculum and school-specific variations.
+
+For Class 9–10, support the relevant secondary-level board curriculum.
+
+For Class 11–12, support the appropriate senior-secondary subjects and streams.
+
+For ICSE and ISC, use the current CISCE syllabus and publications.
+
+Start with 2026–27, but make sessions configurable.
+
+Never assume that a syllabus remains unchanged every year.
+
+Each curriculum entry must have:
+- Board/curriculum.
+- Session.
+- Class.
+- Subject.
+- Chapter.
+- Official source.
+- Source URL.
+- Last verified date.
+- Content review status.
+
+If an official syllabus is not verified, label it "Awaiting verification".
+
+Do not invent missing chapters.
+
+---
+
+# PART 9 — COMPLETE LEARNING CONTENT
+
+Each chapter must have:
+
+1. Introduction.
+2. Learning objectives.
+3. Complete topic coverage.
+4. Detailed original notes.
+5. Definitions.
+6. Important terms.
+7. Diagrams.
+8. Tables.
+9. Formulas.
+10. Derivations where relevant.
+11. Solved examples.
+12. Real-life applications.
+13. Important questions.
+14. Short-answer questions.
+15. Long-answer questions.
+16. Application-based questions.
+17. MCQs.
+18. Practice exercises.
+19. Answers with explanations.
+20. Chapter summary.
+21. Quick revision.
+22. Flashcards.
+23. Chapter test.
+24. Glossary.
+25. References.
+26. Available translations.
+
+Create a structured content-management system so new chapters and materials can be added without changing the application code.
+
+Do not claim every chapter is populated until verified content has actually been added.
+
+Use original explanations and licensed resources.
+
+Do not reproduce copyrighted textbooks or guidebooks.
+
+For NCERT books, provide links to the official textbook portal rather than uploading or redistributing NCERT textbook copies.
+
+---
+
+# PART 10 — GYANSETU NOTES
+
+Create a national educational resource library.
+
+Resource types:
+- Notes.
+- PDFs.
+- Worksheets.
+- Question banks.
+- Assignments.
+- Practical files.
+- Presentations.
+- Mind maps.
+- Revision sheets.
+- Sample papers.
+- Educational videos.
+- Diagrams.
+
+Filters:
+- Board.
+- Session.
+- Class.
+- Subject.
+- Chapter.
+- Language.
+- Resource type.
+- School.
+
+Each resource card must display:
+- Title.
+- Class.
+- Subject.
+- Chapter.
+- Board.
+- Language.
+- Contributor.
+- School.
+- File type.
+- Approval status.
+
+Two visibility settings:
+
+PUBLIC:
+Approved resources available across GyanSetu.
+
+SCHOOL PRIVATE:
+Only authorized school members can access.
+
+Resource upload process:
+
+1. Choose file.
+2. Enter title.
+3. Choose board.
+4. Choose class.
+5. Choose subject.
+6. Choose chapter.
+7. Choose language.
+8. Choose visibility.
+9. Accept copyright declaration.
+10. Submit for review.
+
+Create:
+- File preview.
+- Download.
+- Bookmark.
+- Rating.
+- Report.
+- Version history.
+
+Add secure file validation and moderation.
+
+---
+
+# PART 11 — GYANSETU CONNECT
+
+Create a national school discovery and collaboration network.
+
+School discovery filters:
+- School name.
+- State.
+- City.
+- District.
+- Board.
+
+School profiles:
+- Name.
+- Logo.
+- Description.
+- Location.
+- Board.
+- Verification badge.
+- Public educational activities.
+- Public resources.
+
+Features:
+- School connection requests.
+- School partnerships.
+- Inter-school projects.
+- Teacher collaboration.
+- Science exhibitions.
+- Quiz competitions.
+- Debate events.
+- Coding challenges.
+- Cultural learning activities.
+
+Use moderated school-approved communication.
+
+Never expose student contact details publicly.
+
+Do not allow unrestricted contact between minors and unknown adults.
+
+---
+
+# PART 12 — GYANSETU LANGUAGE
+
+Support:
+- English.
+- Hindi.
+- Kannada.
+- Tamil.
+- Telugu.
+- Malayalam.
+- Marathi.
+- Bengali.
+- Gujarati.
+- Punjabi.
+- Odia.
+- Urdu.
+- Assamese.
+
+Features:
+- Language selection.
+- Translated notes.
+- Translated explanations.
+- Multilingual search.
+- Audio learning.
+- Text-to-speech.
+- Captions.
+- Multilingual AI tutor.
+
+Preserve mathematical and scientific notation.
+
+Identify machine-translated content clearly.
+
+---
+
+# PART 13 — GYANSETU AI
+
+Create an AI learning assistant.
+
+Features:
+- Ask Anything.
+- Doubt Solver.
+- Explain Simply.
+- Explain in Detail.
+- Advanced Explanation.
+- AI Notes Generator.
+- AI Summary.
+- AI Flashcards.
+- AI Quiz Generator.
+- Step-by-Step Mathematics Helper.
+- AI Language Assistant.
+- Ask Your Textbook.
+- AI Study Recommendations.
+
+Allow supported text, image and document input.
+
+Use an external AI service only through secure server-side API integration.
+
+Never expose API keys in frontend code.
+
+Use syllabus-aligned content when available.
+
+Show sources where possible.
+
+Clearly label AI-generated explanations.
+
+Do not guarantee that every AI answer is correct.
+
+---
+
+# PART 14 — GYANSETU QUIZ
+
+Implement:
+- Daily quizzes.
+- Chapter quizzes.
+- Subject tests.
+- Board practice.
+- Mock exams.
+- Revision tests.
+- Teacher-created quizzes.
+- Timed assessments.
+
+Question types:
+- MCQ.
+- True/False.
+- Fill in the blanks.
+- Matching.
+- Short answer.
+- Long answer.
+- Numerical.
+- Image-based.
+
+Features:
+- Question navigation.
+- Timer.
+- Mark for review.
+- Save attempt.
+- Auto-evaluation for objective questions.
+- Explanations.
+- Results.
+- Attempt history.
+- Topic analysis.
+
+Use teacher review or clearly labelled AI-assisted evaluation for descriptive answers.
+
+---
+
+# PART 15 — GYANSETU INSIGHTS
+
+Create analytics with:
+- Subject progress.
+- Chapter progress.
+- Quiz scores.
+- Study time.
+- Learning milestones.
+- Revision status.
+- Strong topics.
+- Topics needing improvement.
+
+Use clear charts:
+- Bar.
+- Line.
+- Progress circle.
+- Weekly activity.
+
+Make student progress private by default.
+
+---
+
+# PART 16 — GYANSETU PLANNER
+
+Implement:
+- Daily timetable.
+- Weekly timetable.
+- Monthly calendar.
+- Exam countdown.
+- Study tasks.
+- Assignment reminders.
+- Revision reminders.
+- Completion goals.
+
+Allow users to add, edit, delete and complete tasks.
+
+Save all information in the database.
+
+---
+
+# PART 17 — GYANSETU LABS
+
+Include:
+- Virtual science simulations.
+- Mathematics visualizations.
+- Physics simulations.
+- Chemistry learning models.
+- Biology diagrams.
+- Coding playground.
+- Flowchart builder.
+- Interactive educational models.
+
+Organize by class and subject.
+
+Clearly identify simulations.
+
+---
+
+# PART 18 — GYANSETU ACHIEVE
+
+Include:
+- Learning badges.
+- Chapter completion awards.
+- Participation certificates.
+- Learning milestones.
+- Quiz achievements.
+- Project certificates.
+- Positive learning streaks.
+
+Keep achievements encouraging.
+
+Avoid public humiliation or compulsory academic rankings.
+
+---
+
+# PART 19 — OPTIONAL PARENT DASHBOARD
+
+Provide a parent role with:
+- Authorized child progress.
+- Assignment status.
+- Exam calendar.
+- School announcements.
+- Teacher feedback.
+- Learning activity summary.
+
+Only verified, authorized parent-child relationships can access child information.
+
+---
+
+# PART 20 — DATABASE DESIGN
+
+Use PostgreSQL.
+
+Create proper relational tables for:
+
+- profiles
+- user_roles
+- schools
+- school_memberships
+- school_verifications
+- boards
+- academic_sessions
+- classes
+- subjects
+- chapters
+- topics
+- learning_resources
+- resource_versions
+- resource_reviews
+- resource_reports
+- bookmarks
+- languages
+- translations
+- quizzes
+- questions
+- quiz_attempts
+- answers
+- assignments
+- submissions
+- study_plans
+- study_tasks
+- learning_progress
+- achievements
+- school_connections
+- school_projects
+- announcements
+- notifications
+- parent_student_links
+- audit_logs
+
+Use:
+- Foreign keys.
+- Appropriate indexes.
+- Data validation.
+- Unique constraints.
+- Timestamps.
+- Soft deletion where appropriate.
+- Database migrations.
+
+Implement database-level access policies.
+
+Public approved resources must be discoverable by all eligible users.
+
+School-private resources must remain private.
+
+Students must only access their authorized personal records.
+
+Teachers must only access authorized classes and students.
+
+School administrators must only access their own school's protected information.
+
+Super-admin operations must be tightly restricted.
+
+---
+
+# PART 21 — SECURITY AND PRIVACY
+
+Implement:
+- Secure password hashing.
+- Email verification.
+- Password reset.
+- Session management.
+- Server-side role checks.
+- Database access controls.
+- Row Level Security.
+- Rate limiting.
+- File validation.
+- Protected uploads.
+- Audit logs.
+- Secure environment variables.
+- Error handling.
+- Backups.
+- Account deletion processes.
+- Privacy controls.
+
+Never store plain-text passwords.
+
+Never place service-role database keys or secret API keys in frontend code.
+
+Because GyanSetu serves minors, implement age-appropriate privacy and consent workflows.
+
+Review applicable Indian data protection requirements, including the Digital Personal Data Protection Act, 2023 and applicable Rules.
+
+Do not claim legal compliance without an appropriate review.
+
+---
+
+# PART 22 — SEARCH AND NOTIFICATIONS
+
+Create global search for:
+- Schools.
+- Notes.
+- Chapters.
+- Subjects.
+- Questions.
+- Resources.
+- Activities.
+
+Search must respect resource visibility.
+
+Create in-app notifications for:
+- Assignment deadlines.
+- Quiz availability.
+- Teacher feedback.
+- Resource approvals.
+- School connections.
+- School announcements.
+- Learning reminders.
+
+Provide notification preferences.
+
+---
+
+# PART 23 — TECHNICAL IMPLEMENTATION REQUIREMENTS
+
+Create a maintainable project structure.
+
+Separate:
+- Pages.
+- Components.
+- Backend APIs.
+- Database functions.
+- Authentication.
+- Authorization.
+- File storage.
+- Educational content.
+- AI integration.
+- Utilities.
+- Tests.
+
+Use TypeScript and meaningful naming.
+
+Implement:
+- Form validation.
+- Loading states.
+- Error states.
+- Empty states.
+- Success notifications.
+- Responsive layouts.
+- Accessible components.
+- Error boundaries.
+- Optimized images.
+- Database query optimization.
+
+No placeholder links.
+
+No dead buttons.
+
+No fake API responses presented as genuine.
+
+If a third-party integration is not configured, show a clear setup message.
+
+---
+
+# PART 24 — REQUIRED TESTING
+
+Before deployment, perform actual tests.
+
+Authentication tests:
+- Student registration.
+- Student login.
+- Teacher login.
+- School login.
+- Admin login.
+- Password recovery.
+- Role authorization.
+
+School tests:
+- School registration.
+- School verification.
+- School discovery.
+- School connections.
+- School-private access.
+
+Library tests:
+- Resource upload.
+- Approval.
+- Rejection.
+- Public visibility.
+- Private visibility.
+- Search.
+- Download.
+- Bookmark.
+
+Learning tests:
+- Class selection.
+- Subject selection.
+- Chapter opening.
+- Notes viewing.
+- Quiz attempt.
+- Quiz scoring.
+- Progress saving.
+- Planner task saving.
+
+Security tests:
+- Unauthorized route access.
+- Cross-school private data access.
+- File upload validation.
+- API permission checks.
+- Secret exposure checks.
+
+Responsive tests:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Fix all critical and high-priority errors before production release.
+
+Do not say a test passed unless it was actually run.
+
+---
+
+# PART 25 — ACTUAL DEPLOYMENT AND PUBLISHING
+
+THIS IS A MANDATORY PART OF THE TASK.
+
+I want the website published online, not merely generated locally.
+
+Perform the following steps using the capabilities available in the Cloud AI builder:
+
+1. Create the production-ready application.
+2. Configure the backend.
+3. Create the production database.
+4. Apply database migrations.
+5. Configure authentication.
+6. Configure secure file storage.
+7. Configure environment variables.
+8. Connect the GitHub repository if supported.
+9. Build the production version.
+10. Fix build errors.
+11. Run available tests.
+12. Deploy to the hosting provider.
+13. Verify the deployed website.
+14. Test the public homepage.
+15. Test the login pages.
+16. Test the main dashboards.
+17. Verify database connectivity.
+18. Verify public and private resource permissions.
+19. Provide the final live website URL.
+
+If custom-domain support is available, explain how to connect a domain.
+
+If deployment requires my account authorization, API keys, billing approval or manual confirmation, tell me exactly what I must do.
+
+Never invent a deployment URL.
+
+Never claim deployment succeeded if it did not.
+
+If the Cloud AI builder cannot deploy the application itself, provide the complete deployable source code and precise hosting instructions.
+
+---
+
+# PART 26 — BEGINNER-FRIENDLY DELIVERY
+
+I am a beginner.
+
+Explain the process in simple language.
+
+Provide:
+
+- Complete source code.
+- Project folder structure.
+- Database schema.
+- SQL migration files.
+- Environment variable template.
+- Installation instructions.
+- Local running instructions.
+- Database setup.
+- Authentication setup.
+- API configuration.
+- GitHub setup.
+- Deployment instructions.
+- Testing instructions.
+- Admin account creation instructions.
+
+Use free or low-cost services where practical.
+
+Explain the free-tier limits and any possible future costs.
+
+Do not request that I publish private credentials in chat or commit secrets to GitHub.
+
+---
+
+# PART 27 — FINAL ACCEPTANCE CRITERIA
+
+GYANSETU is not considered complete until:
+
+- The public website opens online.
+- Homepage works.
+- All navigation works.
+- Four separate login entry points work.
+- Each role sees the correct dashboard.
+- Authentication is real.
+- Database information persists.
+- Student registration works.
+- Teacher registration works.
+- School registration works.
+- School verification works.
+- Resource upload works.
+- Resource moderation works.
+- Public resources can be shared across schools.
+- Private resources remain protected.
+- Curriculum pages are structured correctly.
+- Official educational links open correctly.
+- Search works.
+- Quizzes work.
+- Results are saved.
+- Study plans are saved.
+- Notifications work where configured.
+- Mobile design works.
+- Authorization tests pass.
+- Production build succeeds.
+- Live deployment is verified.
+
+At the end, provide a completion report with:
+
+1. Live website URL.
+2. Source-code repository URL, if created.
+3. Backend provider.
+4. Database provider.
+5. Features completed.
+6. Features not yet completed.
+7. Tests performed and their actual results.
+8. External API integrations requiring configuration.
+9. Deployment instructions.
+10. Remaining costs or limitations.
+
+## FINAL COMMAND
+
+START BUILDING GYANSETU NOW.
+
+Do not respond with only a plan.
+
+Inspect your available development and deployment tools, create the actual application, implement its backend, configure the database, test the features and publish it online.
+
+Prioritize a fully working foundation first.
+
+Preserve the professional GyanSetu design throughout all phases.
+
+The result must be a real, usable, responsive and publishable educational platform for students, teachers and schools throughout India.
+
+GYANSETU — ONE NATION. MANY SCHOOLS. ONE LEARNING NETWORK.

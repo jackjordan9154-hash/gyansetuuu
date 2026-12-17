@@ -1,0 +1,6 @@
+{
+  "name": "GYANSETU",
+  "description": "GYANSETU Education Network — One Nation. Many Schools. One Learning Network. Nationwide K-12 learning platform connecting Indian students, teachers, and schools across NCERT, CBSE, ICSE, and ISC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

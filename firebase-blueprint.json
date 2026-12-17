@@ -1,0 +1,350 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private user account and academic profile with PII isolated to owner and Super Admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "fullName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "role": { "type": "string", "enum": ["student", "teacher", "school_admin", "parent", "super_admin"] },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "board": { "type": "string", "maxLength": 40 },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "schoolName": { "type": "string", "maxLength": 160 },
+        "state": { "type": "string", "maxLength": 80 },
+        "city": { "type": "string", "maxLength": 80 },
+        "preferredLanguage": { "type": "string", "maxLength": 40 },
+        "subjectsTaught": { "type": "string", "maxLength": 240 },
+        "classesTaught": { "type": "string", "maxLength": 120 },
+        "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] },
+        "parentalConsentConfirmed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "fullName", "role", "preferredLanguage", "verificationStatus", "createdAt", "updatedAt"]
+    },
+    "School": {
+      "title": "School",
+      "description": "Registered Indian school profile in the GyanSetu Connect network.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "board": { "type": "string", "enum": ["CBSE", "ICSE", "ISC", "NCERT", "State Board"] },
+        "address": { "type": "string", "maxLength": 260 },
+        "city": { "type": "string", "maxLength": 80 },
+        "district": { "type": "string", "maxLength": 80 },
+        "state": { "type": "string", "maxLength": 80 },
+        "officialEmail": { "type": "string", "format": "email", "maxLength": 160 },
+        "contactPhone": { "type": "string", "maxLength": 40 },
+        "adminUid": { "type": "string", "maxLength": 128 },
+        "adminName": { "type": "string", "maxLength": 120 },
+        "description": { "type": "string", "maxLength": 1000 },
+        "verificationStatus": { "type": "string", "enum": ["pending", "verified", "rejected"] },
+        "studentCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "board", "city", "state", "adminUid", "verificationStatus", "createdAt", "updatedAt"]
+    },
+    "LearningResource": {
+      "title": "LearningResource",
+      "description": "GyanSetu Notes study material with PUBLIC cross-school sharing or SCHOOL_PRIVATE access control.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "resourceType": { "type": "string", "maxLength": 48 },
+        "board": { "type": "string", "maxLength": 40 },
+        "session": { "type": "string", "maxLength": 24 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "chapter": { "type": "string", "maxLength": 160 },
+        "language": { "type": "string", "maxLength": 40 },
+        "contributorUid": { "type": "string", "maxLength": 128 },
+        "contributorName": { "type": "string", "maxLength": 120 },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "schoolName": { "type": "string", "maxLength": 160 },
+        "visibility": { "type": "string", "enum": ["public", "school_private"] },
+        "approvalStatus": { "type": "string", "enum": ["pending", "approved", "rejected"] },
+        "fileName": { "type": "string", "maxLength": 180 },
+        "fileType": { "type": "string", "maxLength": 40 },
+        "contentMarkdown": { "type": "string", "maxLength": 15000 },
+        "copyrightDeclared": { "type": "boolean" },
+        "version": { "type": "integer" },
+        "ratingSum": { "type": "number" },
+        "ratingCount": { "type": "integer" },
+        "downloadCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "resourceType", "board", "session", "classLevel", "subject", "chapter", "language", "contributorUid", "contributorName", "schoolId", "schoolName", "visibility", "approvalStatus", "copyrightDeclared", "version", "createdAt", "updatedAt"]
+    },
+    "ChapterContent": {
+      "title": "ChapterContent",
+      "description": "Structured curriculum chapter stored in CMS with syllabus verification metadata.",
+      "type": "object",
+      "properties": {
+        "board": { "type": "string", "maxLength": 40 },
+        "session": { "type": "string", "maxLength": 24 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "chapterNumber": { "type": "integer" },
+        "title": { "type": "string", "maxLength": 180 },
+        "officialSource": { "type": "string", "maxLength": 120 },
+        "sourceUrl": { "type": "string", "maxLength": 300 },
+        "lastVerifiedDate": { "type": "string", "maxLength": 40 },
+        "reviewStatus": { "type": "string", "enum": ["verified", "awaiting_verification"] },
+        "introduction": { "type": "string", "maxLength": 2000 },
+        "summary": { "type": "string", "maxLength": 3000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["board", "session", "classLevel", "subject", "chapterNumber", "title", "officialSource", "sourceUrl", "reviewStatus", "createdAt"]
+    },
+    "Quiz": {
+      "title": "Quiz",
+      "description": "Assessment or practice quiz with objective and descriptive questions.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 180 },
+        "category": { "type": "string", "maxLength": 48 },
+        "board": { "type": "string", "maxLength": 40 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "chapter": { "type": "string", "maxLength": 160 },
+        "durationMinutes": { "type": "integer" },
+        "creatorUid": { "type": "string", "maxLength": 128 },
+        "creatorName": { "type": "string", "maxLength": 120 },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "visibility": { "type": "string", "enum": ["public", "school_private"] },
+        "questions": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "board", "classLevel", "subject", "durationMinutes", "creatorUid", "visibility", "questions", "createdAt"]
+    },
+    "QuizAttempt": {
+      "title": "QuizAttempt",
+      "description": "Private student quiz submission, score, and topic mastery analysis.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "quizId": { "type": "string", "maxLength": 128 },
+        "quizTitle": { "type": "string", "maxLength": 180 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "score": { "type": "number" },
+        "totalMarks": { "type": "number" },
+        "percentage": { "type": "number" },
+        "timeSpentSeconds": { "type": "integer" },
+        "strongTopics": { "type": "array" },
+        "weakTopics": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "quizId", "quizTitle", "subject", "score", "totalMarks", "percentage", "timeSpentSeconds", "createdAt"]
+    },
+    "StudyTask": {
+      "title": "StudyTask",
+      "description": "Personal study planner task, timetable slot, or exam countdown item.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "taskType": { "type": "string", "enum": ["study", "assignment", "revision", "exam"] },
+        "dueDate": { "type": "string", "maxLength": 32 },
+        "timeSlot": { "type": "string", "maxLength": 40 },
+        "dayOfWeek": { "type": "string", "maxLength": 20 },
+        "priority": { "type": "string", "enum": ["low", "medium", "high"] },
+        "completed": { "type": "boolean" },
+        "notes": { "type": "string", "maxLength": 500 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "subject", "taskType", "dueDate", "priority", "completed", "createdAt", "updatedAt"]
+    },
+    "Bookmark": {
+      "title": "Bookmark",
+      "description": "User saved learning resource or curriculum chapter.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "targetType": { "type": "string", "enum": ["resource", "chapter"] },
+        "title": { "type": "string", "maxLength": 180 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "board": { "type": "string", "maxLength": 40 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "targetId", "targetType", "title", "createdAt"]
+    },
+    "Assignment": {
+      "title": "Assignment",
+      "description": "Teacher-created class assignment scoped to a school.",
+      "type": "object",
+      "properties": {
+        "teacherUid": { "type": "string", "maxLength": 128 },
+        "teacherName": { "type": "string", "maxLength": 120 },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "classLevel": { "type": "string", "maxLength": 32 },
+        "subject": { "type": "string", "maxLength": 80 },
+        "title": { "type": "string", "maxLength": 180 },
+        "description": { "type": "string", "maxLength": 2000 },
+        "dueDate": { "type": "string", "maxLength": 32 },
+        "maxMarks": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["teacherUid", "teacherName", "schoolId", "classLevel", "subject", "title", "dueDate", "maxMarks", "createdAt"]
+    },
+    "Submission": {
+      "title": "Submission",
+      "description": "Student assignment submission and teacher grading feedback.",
+      "type": "object",
+      "properties": {
+        "assignmentId": { "type": "string", "maxLength": 128 },
+        "assignmentTitle": { "type": "string", "maxLength": 180 },
+        "studentUid": { "type": "string", "maxLength": 128 },
+        "studentName": { "type": "string", "maxLength": 120 },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "content": { "type": "string", "maxLength": 5000 },
+        "status": { "type": "string", "enum": ["submitted", "reviewed"] },
+        "feedback": { "type": "string", "maxLength": 1500 },
+        "marksAwarded": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["assignmentId", "studentUid", "studentName", "schoolId", "content", "status", "createdAt", "updatedAt"]
+    },
+    "SchoolConnection": {
+      "title": "SchoolConnection",
+      "description": "Moderated partnership request between two schools.",
+      "type": "object",
+      "properties": {
+        "fromSchoolId": { "type": "string", "maxLength": 128 },
+        "fromSchoolName": { "type": "string", "maxLength": 160 },
+        "toSchoolId": { "type": "string", "maxLength": 128 },
+        "toSchoolName": { "type": "string", "maxLength": 160 },
+        "requesterUid": { "type": "string", "maxLength": 128 },
+        "purpose": { "type": "string", "maxLength": 500 },
+        "status": { "type": "string", "enum": ["pending", "accepted", "declined"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fromSchoolId", "fromSchoolName", "toSchoolId", "toSchoolName", "requesterUid", "purpose", "status", "createdAt", "updatedAt"]
+    },
+    "SchoolProject": {
+      "title": "SchoolProject",
+      "description": "Inter-school collaborative project, science exhibition, debate, or coding challenge.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 180 },
+        "category": { "type": "string", "maxLength": 60 },
+        "description": { "type": "string", "maxLength": 1500 },
+        "hostSchoolId": { "type": "string", "maxLength": 128 },
+        "hostSchoolName": { "type": "string", "maxLength": 160 },
+        "creatorUid": { "type": "string", "maxLength": 128 },
+        "targetClasses": { "type": "string", "maxLength": 80 },
+        "eventDate": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["open", "active", "completed"] },
+        "participantsCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "description", "hostSchoolId", "hostSchoolName", "creatorUid", "eventDate", "status", "createdAt"]
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Platform-wide or school-scoped official announcement.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 180 },
+        "body": { "type": "string", "maxLength": 2000 },
+        "scope": { "type": "string", "enum": ["platform", "school"] },
+        "schoolId": { "type": "string", "maxLength": 128 },
+        "authorUid": { "type": "string", "maxLength": 128 },
+        "authorName": { "type": "string", "maxLength": 120 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "body", "scope", "authorUid", "authorName", "createdAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "User-private in-app notification.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "title": { "type": "string", "maxLength": 160 },
+        "message": { "type": "string", "maxLength": 500 },
+        "category": { "type": "string", "maxLength": 40 },
+        "read": { "type": "boolean" },
+        "link": { "type": "string", "maxLength": 160 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "message", "category", "read", "createdAt"]
+    },
+    "ResourceReport": {
+      "title": "ResourceReport",
+      "description": "Moderation report flagged by a user on a study resource.",
+      "type": "object",
+      "properties": {
+        "resourceId": { "type": "string", "maxLength": 128 },
+        "resourceTitle": { "type": "string", "maxLength": 180 },
+        "reporterUid": { "type": "string", "maxLength": 128 },
+        "reason": { "type": "string", "maxLength": 80 },
+        "details": { "type": "string", "maxLength": 800 },
+        "status": { "type": "string", "enum": ["open", "resolved"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["resourceId", "resourceTitle", "reporterUid", "reason", "status", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable administrative and moderation audit trail.",
+      "type": "object",
+      "properties": {
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 200 },
+        "action": { "type": "string", "maxLength": 80 },
+        "targetType": { "type": "string", "maxLength": 60 },
+        "targetId": { "type": "string", "maxLength": 128 },
+        "summary": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actorUid", "action", "targetType", "targetId", "summary", "createdAt"]
+    },
+    "ParentStudentLink": {
+      "title": "ParentStudentLink",
+      "description": "Authorized parent-guardian to student link requiring verification before viewing progress.",
+      "type": "object",
+      "properties": {
+        "parentUid": { "type": "string", "maxLength": 128 },
+        "parentEmail": { "type": "string", "format": "email", "maxLength": 200 },
+        "studentUid": { "type": "string", "maxLength": 128 },
+        "studentEmail": { "type": "string", "format": "email", "maxLength": 200 },
+        "studentName": { "type": "string", "maxLength": 120 },
+        "status": { "type": "string", "enum": ["pending", "verified"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["parentUid", "parentEmail", "studentEmail", "studentName", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "Private user profiles isolated to owner and Super Admin" },
+    "/schools/{schoolId}": { "schema": { "$ref": "#/entities/School" }, "description": "Registered schools directory" },
+    "/learning_resources/{resourceId}": { "schema": { "$ref": "#/entities/LearningResource" }, "description": "National & school-private study materials library" },
+    "/chapters/{chapterId}": { "schema": { "$ref": "#/entities/ChapterContent" }, "description": "Structured curriculum CMS chapters" },
+    "/quizzes/{quizId}": { "schema": { "$ref": "#/entities/Quiz" }, "description": "National and teacher-authored quizzes" },
+    "/quiz_attempts/{attemptId}": { "schema": { "$ref": "#/entities/QuizAttempt" }, "description": "Private student quiz scores and topic analysis" },
+    "/study_tasks/{taskId}": { "schema": { "$ref": "#/entities/StudyTask" }, "description": "Private student study planner tasks" },
+    "/bookmarks/{bookmarkId}": { "schema": { "$ref": "#/entities/Bookmark" }, "description": "User bookmarked resources and chapters" },
+    "/assignments/{assignmentId}": { "schema": { "$ref": "#/entities/Assignment" }, "description": "School-scoped teacher assignments" },
+    "/submissions/{submissionId}": { "schema": { "$ref": "#/entities/Submission" }, "description": "Student assignment submissions and teacher feedback" },
+    "/school_connections/{connectionId}": { "schema": { "$ref": "#/entities/SchoolConnection" }, "description": "Inter-school partnership requests" },
+    "/school_projects/{projectId}": { "schema": { "$ref": "#/entities/SchoolProject" }, "description": "Public inter-school learning projects and competitions" },
+    "/announcements/{announcementId}": { "schema": { "$ref": "#/entities/Announcement" }, "description": "Platform and school announcements" },
+    "/notifications/{notificationId}": { "schema": { "$ref": "#/entities/Notification" }, "description": "Private user notifications" },
+    "/resource_reports/{reportId}": { "schema": { "$ref": "#/entities/ResourceReport" }, "description": "Content moderation reports" },
+    "/audit_logs/{logId}": { "schema": { "$ref": "#/entities/AuditLog" }, "description": "Moderation and governance audit trail" },
+    "/parent_student_links/{linkId}": { "schema": { "$ref": "#/entities/ParentStudentLink" }, "description": "Authorized parent-to-student relationship links" }
+  }
+}
